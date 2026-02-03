@@ -1,0 +1,15 @@
+mp-api
+pymatgen
+mendeleev
+scikit-learn
+xgboost
+shap
+deap
+langchain
+chromadb
+pytest
+pandas
+numpy
+matplotlib
+seaborn
+python-dotenv
