@@ -5,6 +5,26 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Status: Complete](https://img.shields.io/badge/Status-Complete-green.svg)]()
+[![Research Paper](https://img.shields.io/badge/Paper-ResearchGate-00CCBB.svg)](https://www.researchgate.net/publication/400368393_A_Theoretical_Framework_for_the_Physics_Guided_Generative_Design_of_High-Capacity_Battery_Cathodes_via_Structure_Free_Chemical_Encoding)
+
+---
+
+## 📄 Research Paper
+
+**[A Theoretical Framework for the Physics-Guided Generative Design of High-Capacity Battery Cathodes via Structure-Free Chemical Encoding](https://www.researchgate.net/publication/400368393_A_Theoretical_Framework_for_the_Physics_Guided_Generative_Design_of_High-Capacity_Battery_Cathodes_via_Structure_Free_Chemical_Encoding)**
+
+This repository contains the complete implementation of the framework described in the research paper. If you use this work, please cite:
+
+```bibtex
+@article{khanna2025battery,
+  title={A Theoretical Framework for the Physics-Guided Generative Design of High-Capacity Battery Cathodes via Structure-Free Chemical Encoding},
+  author={Khanna, Aman},
+  journal={ResearchGate},
+  year={2025},
+  month={February},
+  url={https://www.researchgate.net/publication/400368393}
+}
+```
 
 ---
 
@@ -171,10 +191,43 @@ Traditional ML models for materials discovery suffer from **survivorship bias** 
 
 ---
 
-## 📝 License
+## � Citation
+
+If you use this work in your research, please cite:
+
+```bibtex
+@article{khanna2025battery,
+  title={A Theoretical Framework for the Physics-Guided Generative Design of High-Capacity Battery Cathodes via Structure-Free Chemical Encoding},
+  author={Khanna, Aman},
+  journal={ResearchGate},
+  year={2025},
+  month={February},
+  url={https://www.researchgate.net/publication/400368393}
+}
+```
+
+**Paper:** [ResearchGate Publication](https://www.researchgate.net/publication/400368393_A_Theoretical_Framework_for_the_Physics_Guided_Generative_Design_of_High-Capacity_Battery_Cathodes_via_Structure_Free_Chemical_Encoding)
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+
+---
+
+## �📝 License
 
 MIT License - See [LICENSE](LICENSE) for details.
 
 ---
 
-*Last Updated: February 2, 2026*
+## 👤 Author
+
+**Aman Khanna**
+- ResearchGate: [View Profile](https://www.researchgate.net/profile/Aman-Khanna)
+- GitHub: [@Khanna-Aman](https://github.com/Khanna-Aman)
+
+---
+
+*Last Updated: February 3, 2025*
