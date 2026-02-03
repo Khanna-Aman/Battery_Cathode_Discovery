@@ -13,18 +13,7 @@
 
 **[A Theoretical Framework for the Physics-Guided Generative Design of High-Capacity Battery Cathodes via Structure-Free Chemical Encoding](https://www.researchgate.net/publication/400368393_A_Theoretical_Framework_for_the_Physics_Guided_Generative_Design_of_High-Capacity_Battery_Cathodes_via_Structure_Free_Chemical_Encoding)**
 
-This repository contains the complete implementation of the framework described in the research paper. If you use this work, please cite:
-
-```bibtex
-@article{khanna2025battery,
-  title={A Theoretical Framework for the Physics-Guided Generative Design of High-Capacity Battery Cathodes via Structure-Free Chemical Encoding},
-  author={Khanna, Aman},
-  journal={ResearchGate},
-  year={2025},
-  month={February},
-  url={https://www.researchgate.net/publication/400368393}
-}
-```
+This repository contains the complete implementation of the framework described in the research paper.
 
 ---
 
@@ -193,20 +182,9 @@ Traditional ML models for materials discovery suffer from **survivorship bias** 
 
 ## � Citation
 
-If you use this work in your research, please cite:
+If you use this work, please reference the research paper:
 
-```bibtex
-@article{khanna2025battery,
-  title={A Theoretical Framework for the Physics-Guided Generative Design of High-Capacity Battery Cathodes via Structure-Free Chemical Encoding},
-  author={Khanna, Aman},
-  journal={ResearchGate},
-  year={2025},
-  month={February},
-  url={https://www.researchgate.net/publication/400368393}
-}
-```
-
-**Paper:** [ResearchGate Publication](https://www.researchgate.net/publication/400368393_A_Theoretical_Framework_for_the_Physics_Guided_Generative_Design_of_High-Capacity_Battery_Cathodes_via_Structure_Free_Chemical_Encoding)
+**[A Theoretical Framework for the Physics-Guided Generative Design of High-Capacity Battery Cathodes via Structure-Free Chemical Encoding](https://www.researchgate.net/publication/400368393_A_Theoretical_Framework_for_the_Physics_Guided_Generative_Design_of_High-Capacity_Battery_Cathodes_via_Structure_Free_Chemical_Encoding)**
 
 ---
 
@@ -225,7 +203,7 @@ MIT License - See [LICENSE](LICENSE) for details.
 ## 👤 Author
 
 **Aman Khanna**
-- ResearchGate: [View Profile](https://www.researchgate.net/profile/Aman-Khanna)
+- ResearchGate: [https://www.researchgate.net/profile/Aman-Khanna-8](https://www.researchgate.net/profile/Aman-Khanna-8)
 - GitHub: [@Khanna-Aman](https://github.com/Khanna-Aman)
 
 ---
