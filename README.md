@@ -180,7 +180,7 @@ Traditional ML models for materials discovery suffer from **survivorship bias** 
 
 ---
 
-## � Citation
+## 📝 Citation
 
 If you use this work, please reference the research paper:
 
@@ -188,13 +188,8 @@ If you use this work, please reference the research paper:
 
 ---
 
-## 🤝 Contributing
 
-Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
----
-
-## �📝 License
+## 📝 License
 
 MIT License - See [LICENSE](LICENSE) for details.
 
